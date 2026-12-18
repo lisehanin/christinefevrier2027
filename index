@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vos vacances de février 2027</title>
+<meta name="claude:search" content="Mini-site sobre de présentation d'offres de séjours en famille pour février 2027 : Égypte, La Réunion et Ténérife. Un récapitulatif des prix, puis un onglet par destination avec des offres dépliables et une page pratique (météo, activités, formalités). Ressemble à une brochure d'agence de voyages haut de gamme.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4efe6,#121514);--card:light-dark(#ffffff,#1b201e);--soft:light-dark(#f4efe6,#232927);--ink:light-dark(#1b1d1c,#eceeed);--mute:light-dark(#6b706e,#9ba19f);--line:light-dark(#e4e2dd,#2a2e2d);--acc:light-dark(#1f4e4a,#8cc5bd);--hot:light-dark(#9a3b23,#f0a58c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+.num{font-family:Inter,system-ui,sans-serif;font-weight:600;font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.01em;line-height:1.15}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav.tabs{position:sticky;top:0;z-index:5;background:light-dark(#1f4e4a,#0f1a19);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.tabs a{flex:none;padding:16px 12px 14px;color:#b9d3cf;text-decoration:none;font-size:15px;font-weight:500;border-bottom:2px solid transparent;min-height:44px}
+nav.tabs a[aria-current=page]{color:#fff;border-color:#e2b66a}
+.trip{font-size:14px;color:var(--mute);padding:14px 0 0;margin:0}
+.trip b{color:var(--ink);font-weight:500}
+</style>
+<nav class="tabs" aria-label="Destinations"><div class="wrap">
+<a href="#recap">Récapitulatif</a><a href="#egypte">Égypte</a><a href="#reunion">La Réunion</a><a href="#tenerife">Ténérife</a>
+</div></nav>
+<div class="wrap"><p class="trip"><b>Paris, 25 février → 5 ou 6 mars 2027</b> · 2 adultes, 2 enfants (10 et 15 ans) · 2 chambres · valises en soute comprises</p></div>
+
+<style>
+main.wrap{padding-top:28px;padding-bottom:56px}
+.view[hidden],[hidden]{display:none!important}
+h2{font-size:clamp(30px,6vw,40px)}
+.lead{color:var(--mute);margin:8px 0 22px;max-width:62ch;font-size:15px}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:16px 18px;background:var(--card);border-radius:10px;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.row:hover{box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.row .k{font-size:12px;color:var(--mute);font-weight:600}
+.row .n{font-weight:600;font-size:16px}
+.row .s{font-size:14px;color:var(--mute)}
+.row .p{text-align:right;align-self:center}
+.row .p .num{font-size:21px;display:block}
+.flag{font-size:12px;font-weight:500;color:var(--mute)}
+.flag.over{color:var(--hot)}
+.note{font-size:13px;color:var(--mute);margin-top:16px}
+</style>
+<main class="wrap">
+
+<style>
+.hello h2{font-size:clamp(34px,7vw,46px)}
+.hello p{margin:12px 0 8px;font-size:16px}
+.crit{list-style:none;padding:16px 18px;margin:0 0 8px;background:var(--card);border-radius:12px}
+.crit li{padding:5px 0;font-size:15px}
+.crit b{font-weight:600}
+.dests{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:8px 0 30px}
+.dest{display:block;background:var(--card);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.dest .ph{aspect-ratio:16/9;background:var(--bc) center/cover no-repeat}
+.dest .tx{padding:14px 16px 16px}
+.dest h3{font-size:24px}
+.dest p{margin:4px 0 8px;font-size:14px;color:var(--mute)}
+.dest .from{font-size:14px}.dest .from b{font-weight:600;font-variant-numeric:lining-nums}
+.rt{font-size:26px;margin:0 0 12px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.filters button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 16px;min-height:44px;font-size:14px;font-weight:500}
+.filters button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--card)}
+.credit{font-size:12px;color:var(--mute);margin-top:6px}
+.credit a{color:inherit}
+.band{background-size:cover!important;background-position:center!important}
+</style>
+<section class="view" id="v-recap">
+<div class="hello">
+<h2>Coucou Christine !</h2>
+<p>Petit récap des critères que nous avons fixés ensemble :</p>
+<ul class="crit">
+<li><b>Dates :</b> départ de Paris le jeudi 25 février, retour en France le 5 ou 6 mars 2027</li>
+<li><b>Voyageurs :</b> 2 adultes et 2 enfants de 10 et 15 ans, en <b>2 chambres</b> séparées</li>
+<li><b>Envies :</b> soleil, plage, farniente et excursions, des animations pour les enfants, la sécurité</li>
+<li><b>Formule :</b> tout inclus, ou demi-pension (petit déjeuner et dîner)</li>
+<li><b>Bagages :</b> 2 valises en soute</li>
+<li><b>Budget :</b> 8 000 € tout compris</li>
+<li><b>Hors :</b> République dominicaine et Maghreb</li>
+</ul>
+<p>Voici les destinations que j'ai pu trouver :</p>
+</div>
+<div class="dests" id="dests"></div>
+<h3 class="rt">Le récap en un coup d'œil</h3>
+<div class="filters" role="group" aria-label="Filtrer par destination" id="filters"></div>
+<div class="rows" id="recap-rows"></div>
+<p class="note">Prix pour 4 personnes, vols, hébergement, formule et valises en soute compris. Relevés le 18 décembre 2026, sous réserve de disponibilité au moment de la réservation.</p>
+<p class="credit" id="credits"></p>
+</section>
+
+<style>
+.band{border-radius:14px;padding:26px 22px 22px;color:#fff;margin-bottom:18px;background:var(--bc)}
+.band h2{font-size:clamp(34px,7vw,46px)}
+.band p{margin:8px 0 0;max-width:60ch;font-size:15px;opacity:.92}
+.bfacts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px;font-size:13px}
+.bfacts b{display:block;font-size:20px;font-weight:600;font-variant-numeric:lining-nums}
+.sub{display:flex;gap:22px;margin:4px 0 18px;border-bottom:1px solid var(--line)}
+.sub button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 0 10px;min-height:44px;font-weight:500;color:var(--mute);margin-bottom:-1px}
+.sub button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mute);margin-bottom:6px}
+.bar button{background:none;border:0;color:var(--acc);font-weight:500;padding:10px 0 10px 12px;min-height:44px}
+details.offer{background:var(--card);border-radius:12px;margin-bottom:12px;padding:0 20px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+details.offer>summary{list-style:none;cursor:pointer;padding:20px 0 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
+details.offer>summary::-webkit-details-marker{display:none}
+summary .hot{grid-column:1/-1;font-size:12px;font-weight:600;color:var(--hot)}
+summary h3{font-size:25px}
+summary .where{font-size:14px;color:var(--mute)}
+summary .pr{text-align:right;grid-row:span 2}
+summary .pr .num{font-size:22px;display:block;color:var(--acc)}
+summary .pr small{font-size:12px;color:var(--mute)}
+summary .key{grid-column:1/-1;font-size:14px;margin-top:6px}
+summary .key span+span::before{content:" · ";color:var(--mute)}
+summary .tog{grid-column:1/-1;font-size:13px;font-weight:500;color:var(--acc);margin-top:4px}
+details[open] .tog .o,details:not([open]) .tog .c{display:none}
+.body{padding:4px 0 24px}
+dl.facts{margin:0;display:grid;grid-template-columns:8.5em minmax(0,1fr);border-top:1px solid var(--line)}
+dl.facts dt,dl.facts dd{padding:11px 0;border-bottom:1px solid var(--line);margin:0}
+dl.facts dt{font-size:13px;font-weight:600;color:var(--mute);padding-right:12px}
+dl.facts dd{font-size:15px}
+dl.facts dd b{font-weight:600}
+dl.facts .ln{display:block}
+dl.facts .ln+.ln{margin-top:3px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:20px}
+.cols h4{margin:0 0 8px;font-size:13px;font-weight:600}
+.cols ul{margin:0;padding:0;list-style:none}
+.cols li{position:relative;padding-left:18px;margin-bottom:7px;font-size:15px}
+.cols .plus li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:600}
+.cols .attn h4{color:var(--hot)}
+.cols .attn li::before{content:"!";position:absolute;left:4px;color:var(--hot);font-weight:700}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.photos{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:4px;background:var(--acc);color:var(--card);text-decoration:none;font-size:14px;font-weight:600}
+.nb{font-size:13px;color:var(--mute);margin:8px 0 0}
+.closebtn{background:none;border:1px solid var(--line);border-radius:4px;padding:8px 16px;min-height:44px;font-size:14px}
+@media(max-width:560px){dl.facts{grid-template-columns:1fr}dl.facts dt{border-bottom:0;padding-bottom:0}summary h3{font-size:23px}}
+</style>
+<section class="view" id="v-dest" hidden>
+<div class="band" id="band"><h2 id="d-title"></h2><p id="d-lead"></p><div class="bfacts" id="bfacts"></div></div>
+<div class="sub" role="tablist" aria-label="Rubriques">
+<button role="tab" id="t-offres" aria-selected="true">Offres</button>
+<button role="tab" id="t-infos" aria-selected="false">À propos</button>
+</div>
+<div id="p-offres"></div>
+<div id="p-infos" hidden></div>
+</section>
+
+<style>
+.about section{padding:20px;background:var(--card);border-radius:12px;margin-bottom:12px}
+.about h3{font-size:24px;margin-bottom:10px}
+.about .for{font-size:13px;font-weight:600;color:var(--acc);margin:-4px 0 8px}
+.wx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.wx div{background:var(--soft);padding:12px 10px;border-radius:4px}
+.wx .num{font-size:19px;display:block}
+.wx span{font-size:12px;color:var(--mute)}
+@media(max-width:600px){.dest .ph{aspect-ratio:21/9}}
+@media(max-width:480px){.wx{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.about ul{margin:0;padding:0;list-style:none}
+.about li{padding:8px 0 8px 18px;border-bottom:1px solid var(--line);position:relative;font-size:15px}
+.about li:last-child{border-bottom:0}
+.about li::before{content:"–";position:absolute;left:0;color:var(--mute)}
+.about li b{font-weight:600}
+.about p{margin:0;font-size:15px}
+</style>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--mute);font-size:13px}
+</style>
+<footer><div class="wrap">Proposition préparée par votre conseillère voyage. Prix pour 4 personnes, relevés le 18/12/2026, sous réserve de disponibilité. Informations pratiques à revérifier avant le départ (conseils aux voyageurs sur diplomatie.gouv.fr).</div></footer>
+
+<script>
+{
+const D={
+egypte:{name:"Égypte",lead:"La mer Rouge en février : soleil quasi garanti, mer à 22 °C et des fonds marins parmi les plus beaux du monde. Trois offres en tout inclus, à 4 h 30 – 5 h de vol.",
+offers:[
+{h:"Club Marmara Hurghada",w:"Hurghada • mer Rouge",p:6866,chips:["Tout inclus","Club enfants et ados","Vols directs","9 nuits"],
+f:[["Dates","Du jeudi 25 février au samedi 6 mars 2027 (9 nuits)"],["Vols","Vols directs depuis Orly\nAller : 25/02 Orly 09:50 → Hurghada 16:00\nRetour : 06/03 Hurghada 16:35 → Orly 21:20"],["Valises","2 valises de 25 kg en soute, aller et retour"],["Transferts","Aéroport ⇄ hôtel inclus (navettes partagées)"],["Chambres","1 chambre supérieure + 1 chambre supérieure individuelle (1 adulte + 1 enfant chacune)"],["Formule","Tout compris : petits déjeuners, déjeuners, dîners et boissons locales"],["Excursions","Non incluses, à réserver sur place ou avant le départ"]],
+plus:["Club enfants et club ados encadrés, en français","Animations toute la journée et soirées","Piscines, dont un espace pour les enfants","Plage privée aménagée"],
+attn:["La plage est à 300 m de l'hôtel (pas en bord de mer)","Acompte de 50 % non remboursable à la réservation"]},
+{h:"Club Coralia Royal Lagoons Aqua Park 4*",w:"Hurghada • mer Rouge",p:3947,chips:["Vente flash","Tout inclus","Club ados","Parc aquatique","9 nuits"],hot:"Vente flash",
+f:[["Dates","Du jeudi 25 février au samedi 6 mars 2027 (9 nuits)"],["Vols","Pegasus, avec une escale à Istanbul\nAller : 25/02 Orly 11:50 → Hurghada 00:30 (nuit du 26)\nRetour : 06/03 Hurghada 04:05 → Orly 14:40"],["Valises","Valise en soute comprise sur ces vols (à confirmer à la réservation)"],["Transferts","Aéroport ⇄ hôtel inclus (navettes partagées)"],["Chambres","2 chambres doubles Standard (1 adulte + 1 enfant chacune)"],["Formule","Tout inclus"],["Excursions","Non incluses"]],
+plus:["Grand parc aquatique avec toboggans","Kids club 4-7 ans et 8-12 ans, club ado dès 13 ans, animation en français","En bord de mer","Le prix le plus bas : de la marge pour des excursions"],
+attn:["Vente flash : l'offre peut disparaître ou changer de prix à tout moment","Vols avec escale, arrivée vers 00:30 et départ du retour à 04:05","Option vols directs (09:50 aller, 16:35 retour) : environ +1 245 €, valises en soute en plus"]},
+{h:"Sheraton Sharm Hotel, Resort, Villas & Spa 5*",w:"Charm el-Cheikh • Sinaï",p:7409,chips:["Offre limitée","Tout inclus","3 excursions incluses","Vue mer","9 nuits"],hot:"Offre limitée",
+f:[["Dates","Du jeudi 25 février au samedi 6 mars 2027 (9 nuits)"],["Vols","Turkish Airlines, avec une escale à Istanbul\nAller : 25/02 CDG 18:55 → Charm el-Cheikh 04:00 (nuit du 26)\nRetour : 06/03 Charm el-Cheikh 04:55 → CDG 12:15"],["Valises","Valises en soute comprises"],["Transferts","Transferts privés aller-retour inclus"],["Chambres","2 chambres Supérieures vue mer de 38 m² (surclassement offert)"],["Formule","Tout inclus + restaurants à la carte à volonté (sur réservation)"],["Excursions","3 excursions incluses : journée en bateau dans le parc national de Ras Mohamed avec snorkeling, visite guidée de Charm el-Cheikh, safari en quad dans le désert (3 h)"]],
+plus:["Hôtel 5* en bord de mer, piscines, chambres vue mer","Excursions et transferts privés déjà compris : rien à organiser","Ras Mohamed : un des plus beaux sites de snorkeling de la mer Rouge"],
+attn:["Offre en vente privée limitée dans le temps","Vols avec escale et horaires de nuit","Activités spécifiques pour ados à confirmer avec l'hôtel"]}
+],
+about:{
+intro:"Côte de la mer Rouge, désert et récifs coralliens. Hurghada est une grande station balnéaire animée ; Charm el-Cheikh, à la pointe du Sinaï, est réputée pour ses fonds marins.",
+wx:[["23 °C","l'après-midi"],["17-19 °C","la nuit"],["22 °C","la mer"],["0 jour","de pluie"]],
+wxt:"Fin février, le temps est sec et ensoleillé, mais le vent peut être frais en fin de journée : prévoyez un pull et un coupe-vent. La mer est agréable mais un peu fraîche pour certains enfants.",
+todo:["Snorkeling et plongée sur les récifs : poissons multicolores dès quelques mètres du bord","Journée en bateau : îles Giftun ou Orange Bay (Hurghada), parc national de Ras Mohamed (Charm el-Cheikh)","Safari en quad ou en buggy dans le désert, soirée bédouine sous les étoiles","Sous-marin ou bateau à fond de verre pour voir les coraux sans se mouiller","Pour les curieux : journée à Louxor (temples et Vallée des Rois), longue mais inoubliable"],
+know:["Visa obligatoire : à prendre en ligne avant le départ ou à l'arrivée à l'aéroport (environ 30 $ par personne, montant à vérifier avant le départ)","Passeport valable au moins 6 mois après le retour (conseillé). La carte d'identité est acceptée sous conditions, avec 2 photos d'identité","Décalage horaire : +1 h par rapport à la France","Prévoir des petites coupures en euros ou en dollars pour les pourboires","Boire uniquement de l'eau en bouteille","Chaussures d'eau conseillées (coraux, oursins) et crème solaire respectueuse des récifs","Consulter les conseils aux voyageurs de diplomatie.gouv.fr avant de partir"]}},
+reunion:{name:"La Réunion",lead:"Une île française au milieu de l'océan Indien : lagon, volcan, cirques et cascades. Février, c'est l'été austral, chaud et humide. Vols directs de nuit (environ 11 h).",
+offers:[
+{h:"Hôtel Le Récif 3*",w:"Saint-Gilles-les-Bains • côte ouest",p:7883,chips:["Demi-pension","Kids club","Lagon à 3 min","Vols directs","7 nuits"],
+f:[["Dates","Départ le jeudi 25 février au soir, hôtel du 26 février au 5 mars (7 nuits), retour en France le samedi 6 mars au matin"],["Vols","Air France, vols directs\nAller : 25/02 CDG 23:20 → La Réunion 13:20 (le 26)\nRetour : 05/03 La Réunion 21:05 → CDG 06:05 (le 6)"],["Valises","2 valises en soute, aller et retour"],["Transferts","Non inclus : une voiture de location est conseillée (indispensable pour visiter l'île)"],["Chambres","2 chambres Standard de 28 m², chacune avec un grand lit (1 adulte + 1 enfant par chambre)"],["Formule","Demi-pension : petit déjeuner et dîner (déjeuners et boissons en plus)"],["Excursions","Non incluses"]],
+plus:["Hôtel le plus animé de notre sélection, près de la station de Saint-Gilles","Piscines et lagon de l'Hermitage à quelques minutes à pied","Club enfants 3-11 ans pendant les vacances scolaires"],
+attn:["Un seul grand lit par chambre (lit d'appoint à demander)","Programme pour les ados à confirmer","Location de voiture à prévoir en plus"]},
+{h:"LUX* Saint Gilles Resort 5*",w:"L'Hermitage, Saint-Gilles • côte ouest",p:8933,chips:["Demi-pension","Luxe","Pieds dans l'eau","Vols directs","7 nuits"],
+f:[["Dates","Départ le jeudi 25 février au soir, hôtel du 26 février au 5 mars (7 nuits), retour en France le samedi 6 mars au matin"],["Vols","Air France, vols directs\nAller : 25/02 CDG 23:20 → La Réunion 13:20 (le 26)\nRetour : 05/03 La Réunion 21:05 → CDG 06:05 (le 6)"],["Valises","2 valises en soute, aller et retour"],["Transferts","Non inclus : une voiture de location est conseillée"],["Chambres","2 chambres supérieures de 34 m², vue mer"],["Formule","Demi-pension : petit déjeuner et dîner"],["Excursions","Non incluses"]],
+plus:["Le seul hôtel 5* de l'île les pieds dans l'eau, directement sur la plage de l'Hermitage","Lagon protégé idéal pour le snorkeling, plus grande piscine de l'île","3 restaurants, mini-club 3-12 ans"],
+attn:["Au-dessus du budget d'environ 930 €","Mini-club ouvert pendant les vacances scolaires ; activités ados à confirmer","Location de voiture à prévoir en plus, environ 28 € de taxe de séjour sur place"]}
+],
+about:{
+intro:"Département français, l'île offre une nature spectaculaire : le Piton de la Fournaise (un des volcans les plus actifs au monde), les cirques de Mafate, Cilaos et Salazie, et un lagon protégé sur la côte ouest.",
+wx:[["29-30 °C","l'après-midi"],["23-24 °C","la nuit"],["27-28 °C","la mer"],["Averses","brèves et fortes"]],
+wxt:"C'est la saison chaude et humide, et aussi la saison des cyclones (de décembre à avril). La côte ouest, où se trouvent les hôtels, est la plus sèche et la plus ensoleillée. En cas d'alerte cyclonique, il faut suivre les consignes : c'est rare, mais possible.",
+todo:["Snorkeling dans le lagon de l'Hermitage : tortues et poissons tropicaux","Lever de soleil au Piton de la Fournaise et paysages lunaires de la Plaine des Sables","Point de vue du Maïdo sur le cirque de Mafate","Cascades et bassins pour se baigner en eau douce (Langevin, Bassin la Paix)","Kélonia, l'observatoire des tortues marines à Saint-Leu","Pour les ados : parapente en tandem à Saint-Leu, canyoning, randonnée en cirque"],
+know:["Destination française : carte d'identité suffisante, euros, forfait mobile souvent utilisable comme en métropole","Décalage horaire : +3 h par rapport à la France","Voiture indispensable pour découvrir l'île","Baignade : uniquement dans le lagon et les zones surveillées (risque requin en dehors)","Moustiques : répulsif et vêtements longs le soir","Avant une randonnée, consulter la météo (Météo-France La Réunion) : les sentiers peuvent fermer après de fortes pluies"]}},
+tenerife:{name:"Ténérife",lead:"L'île de l'éternel printemps, à 4 h 30 de Paris et à une heure de décalage seulement : volcan, parcs d'attractions et plages volcaniques. Deux offres en tout inclus, dans le budget.",
+offers:[
+{h:"Club Lookéa Alua Tenerife",w:"Puerto de la Cruz • nord de l'île",p:5014,chips:["Tout inclus","Club enfants et ados","Retour vendredi","8 nuits"],
+f:[["Dates","Du jeudi 25 février au vendredi 5 mars 2027 (8 nuits)"],["Vols","Avec une escale\nAller : 25/02 CDG 10:20 → Ténérife Sud 18:00\nRetour : 05/03 Ténérife Sud 11:00 → CDG 20:55"],["Valises","1 valise en soute par personne (4 au total)"],["Transferts","Aéroport ⇄ club inclus"],["Chambres","2 chambres doubles"],["Formule","Tout inclus"],["Excursions","Non incluses ; le Loro Parque est à 1,1 km, le volcan du Teide à 30 km"]],
+plus:["Le vrai esprit club : clubs enfants et ados, animation en français, soirées et spectacles","À deux pas du Loro Parque, l'un des plus beaux zoos-parcs d'Europe","Le moins cher de toute la sélection"],
+attn:["Hôtel sur les hauteurs de Puerto de la Cruz, pas en bord de plage","Le nord de l'île est plus frais et plus nuageux que le sud","Vols avec escale"]},
+{h:"Landmar Playa La Arena 4*",w:"Puerto de Santiago • ouest de l'île",p:6650,chips:["Tout inclus","À 50 m de la plage","Rénové en 2025","Retour vendredi","8 nuits"],
+f:[["Dates","Du jeudi 25 février au vendredi 5 mars 2027 (8 nuits)"],["Vols","Avec une escale\nAller : 25/02 CDG 10:20 → Ténérife Sud 18:00\nRetour : 05/03 Ténérife Sud 11:00 → CDG 20:55"],["Valises","1 valise en soute par personne (4 au total)"],["Transferts","Aéroport ⇄ hôtel inclus"],["Chambres","2 chambres supérieures"],["Formule","Tout inclus"],["Excursions","Non incluses ; falaises de Los Gigantes à 2 km (sorties en mer pour voir dauphins et baleines-pilotes)"]],
+plus:["À 50 m de la plage de sable noir de Playa de La Arena","Côte ouest, la plus ensoleillée de l'île","Hôtel entièrement rénové en 2025"],
+attn:["Club ados à confirmer avec l'hôtel","Plage de sable volcanique (noir)","Vols avec escale"]}
+],
+about:{
+intro:"La plus grande des îles Canaries (Espagne), au large du Maroc. Le volcan du Teide (3 715 m), plus haut sommet d'Espagne, domine l'île ; le nord est vert et luxuriant, le sud sec et ensoleillé.",
+wx:[["20-22 °C","l'après-midi"],["15 °C","la nuit"],["19 °C","la mer"],["Peu","de pluie"]],
+wxt:"Climat doux de printemps : idéal pour les excursions, un peu frais pour se baigner longtemps (la mer est à 19 °C). Le sud est plus sec que le nord. Au sommet du Teide, il peut faire froid, voire neiger.",
+todo:["Le Teide : téléphérique jusqu'à 3 555 m (réservation conseillée), paysages lunaires du parc national","Loro Parque (Puerto de la Cruz) : orques, dauphins, pingouins, perroquets","Siam Park (sud) : un des plus grands parcs aquatiques d'Europe","Sortie en mer au pied des falaises de Los Gigantes pour voir dauphins et baleines-pilotes","Village de Masca et ses gorges, vieille ville de La Orotava","Piscines naturelles taillées dans la roche volcanique"],
+know:["Espagne, Union européenne : carte d'identité suffisante, euros","Décalage horaire : −1 h par rapport à la France (les Canaries ont une heure de moins)","Carte européenne d'assurance maladie à demander avant de partir","Prévoir un pull et une veste pour les soirées et le Teide","Les plages sont surtout de sable noir volcanique"]}}
+};
+
+const PL={
+egypte:[
+{t:"Hurghada",o:"Club Marmara Hurghada et Club Coralia Royal Lagoons",d:["Grande station balnéaire animée de la mer Rouge, à 20-30 minutes de l'aéroport.","Autour des hôtels : la marina de Hurghada (restaurants, glaciers, promenade le soir) et le vieux quartier d'El Dahar avec son souk.","Excursions phares : journée en bateau aux îles Giftun ou à Orange Bay (snorkeling, plages de sable blanc), safari en quad ou en buggy dans le désert avec soirée bédouine, sortie en sous-marin.","Pour une journée culturelle : Louxor (temples de Karnak et Louxor, Vallée des Rois), environ 4 h de route aller : longue journée, à réserver avec un guide."]},
+{t:"Charm el-Cheikh",o:"Sheraton Sharm Hotel, Resort, Villas & Spa",d:["Station de la pointe sud du Sinaï, réputée pour ses fonds marins ; l'hôtel est sur la côte d'Al Pasha, à environ 13 km de l'aéroport.","Autour : Naama Bay, le quartier le plus vivant (promenade, boutiques, restaurants), et le Vieux Marché pour les souvenirs et les épices.","Déjà inclus dans l'offre : la journée en bateau au parc national de Ras Mohamed, la visite de la ville et le safari en quad.","En option : snorkeling au détroit de Tiran, soirée bédouine, ou journée au Caire en avion pour les pyramides."]}],
+reunion:[
+{t:"Saint-Gilles-les-Bains et L'Hermitage",o:"Hôtel Le Récif et LUX* Saint Gilles",d:["La principale station balnéaire de l'île, sur la côte ouest, la plus ensoleillée. Environ 45 minutes de route depuis l'aéroport de Saint-Denis.","Le lagon de l'Hermitage, protégé par la barrière de corail : eau calme et peu profonde, idéale pour nager et faire du snorkeling avec les enfants.","Au port de Saint-Gilles : l'Aquarium de La Réunion, les bateaux à fond de verre et les sorties en mer pour voir dauphins et tortues.","À moins d'une heure : le marché de Saint-Paul (vendredi et samedi matin), Saint-Leu (Kélonia, parapente), le point de vue du Maïdo sur Mafate. Le Piton de la Fournaise est à environ 2 h : départ très tôt conseillé."]}],
+tenerife:[
+{t:"Puerto de la Cruz (nord)",o:"Club Lookéa Alua Tenerife",d:["Ville balnéaire historique de la côte nord, verte et fleurie, à environ 1 h 15 de l'aéroport de Ténérife Sud.","Le Loro Parque est à 1 km du club : orques, dauphins, pingouins, perroquets, une journée entière pour les enfants.","Le Lago Martiánez, grand complexe de piscines d'eau de mer en plein centre, et la plage de sable noir de Playa Jardín.","À 15 minutes : La Orotava et ses maisons à balcons de bois ; c'est aussi la route la plus directe vers le Teide (environ 1 h)."]},
+{t:"Puerto de Santiago (ouest)",o:"Landmar Playa La Arena",d:["Petite station calme de la côte ouest, la plus ensoleillée, à environ 40 minutes de l'aéroport de Ténérife Sud.","La plage de Playa de La Arena (sable noir) est à 50 m de l'hôtel ; les falaises de Los Gigantes à 2 km.","Depuis le port de Los Gigantes : sorties en bateau pour observer dauphins et baleines-pilotes, présents toute l'année.","À 30-40 minutes : le village de Masca et ses gorges, le parc aquatique Siam Park à Costa Adeje, et le Teide."]}]};
+const LK={"Club Marmara Hurghada":"https://www.tui.fr/club-marmara-hurghada-choix-flex_EGYHHURFL/",
+"Club Coralia Royal Lagoons Aqua Park 4*":"https://www.voyages.leclerc/product/994537",
+"Sheraton Sharm Hotel, Resort, Villas & Spa 5*":"https://www.voyage-prive.com/fiche-produit/details/447199",
+"Hôtel Le Récif 3*":"https://www.fr.lastminute.com/s/tsx/356454?destination=RE&dateFrom=2027-02-25&dateTo=2027-03-05&origin=PAR&pageType=hotelDetail&searchMode=DP&adults=1%3B1&ages=10%3B15&meal=3",
+"LUX* Saint Gilles Resort 5*":"https://www.fr.lastminute.com/hotel/la-reunion/saint-paul/lux-saint-gilles_hid-631092",
+"Club Lookéa Alua Tenerife":"https://www.tui.fr/club-lookea-alua-tenerife-choix-flex-arrivee-tenerife-sud_TFSSLALUFL/",
+"Landmar Playa La Arena 4*":"https://www.tui.fr/tui-selection-hotel-landmar-playa-la-arena-choix-flex_TFSSTARNFL/"};
+const NB={"Sheraton Sharm Hotel, Resort, Villas & Spa 5*":"Site de ventes privées : la fiche s'affiche après inscription gratuite."};
+const IMG={
+egypte:{u:"https://commons.wikimedia.org/wiki/Special:FilePath/Arrecife_de_coral_(Acropora_hemprichii,_Xenia_umbellata,_Siderastrea_savignyana),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-27,_DD_92.jpg?width=1200",c:"Récif de Ras Mohamed : Diego Delso, CC BY-SA 4.0",p:"https://commons.wikimedia.org/wiki/File:Arrecife_de_coral_(Acropora_hemprichii,_Xenia_umbellata,_Siderastrea_savignyana),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-27,_DD_92.jpg"},
+reunion:{u:"https://commons.wikimedia.org/wiki/Special:FilePath/Lagon_Hermitage.jpg?width=1200",c:"Lagon de l'Hermitage : Soonflower, CC BY-SA 4.0",p:"https://commons.wikimedia.org/wiki/File:Lagon_Hermitage.jpg"},
+tenerife:{u:"https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_the_cliffs_of_Los_Gigantes_on_Tenerife,_Spain_(48225322512).jpg?width=1200",c:"Falaises de Los Gigantes : dronepicr, CC BY 2.0",p:"https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_cliffs_of_Los_Gigantes_on_Tenerife,_Spain_(48225322512).jpg"}};
+const TAG={egypte:"Mer Rouge, soleil sec, fonds marins et désert. 3 offres en tout inclus.",reunion:"Île française, lagon, volcan et cirques. 2 offres en demi-pension.",tenerife:"Printemps éternel, volcan et parcs, à 4 h 30 de Paris. 2 offres en tout inclus."};
+const eur=n=>n.toLocaleString('fr-FR')+'\u00a0€';
+const B=8000;
+const order=['egypte','reunion','tenerife'];
+const COL={egypte:'#a9713a',reunion:'#1f6f73',tenerife:'#3d4a3f'};
+const BF={egypte:[['23 °C','fin février'],['22 °C','la mer'],['4 h 30-5 h','de vol'],['+1 h','décalage']],reunion:[['30 °C','fin février'],['28 °C','la mer'],['11 h','de vol direct'],['+3 h','décalage']],tenerife:[['21 °C','fin février'],['19 °C','la mer'],['4 h 30','de vol'],['−1 h','décalage']]};
+// mise en forme : libellé « X : » en gras, heures et chiffres clés en gras
+const fmt=s=>s.split('\n').map(l=>`<span class="ln">${l.replace(/^([^:]{2,22}) : /,'<b>$1 :</b> ').replace(/(\d{1,2}:\d{2})/g,'<b>$1</b>').replace(/(\(\d+ nuits?\))/g,'<b>$1</b>')}</span>`).join('');
+const li=s=>s.replace(/^([^:]{3,40}) : /,'<b>$1 :</b> ');
+const formule=o=>o.f.find(x=>x[0]=='Formule')[1].split(':')[0].split('+')[0].trim();
+const nuits=o=>o.chips.find(c=>/nuits/.test(c));
+let flt='all';
+const rowsEl=document.getElementById('recap-rows'),fEl=document.getElementById('filters');
+function renderRows(){rowsEl.innerHTML=order.filter(k=>flt=='all'||flt==k).flatMap(k=>D[k].offers.map(o=>`<a class="row" href="#${k}"><div><div class="k"><span class="dot" style="background:${COL[k]}"></span>${D[k].name}</div><div class="n">${o.h}</div><div class="s">${formule(o)} · ${nuits(o)}</div></div><div class="p"><span class="num">${eur(o.p)}</span><span class="flag${o.p>B?' over':''}">${o.p<=B?'Dans le budget':'+'+eur(o.p-B)+' sur le budget'}</span></div></a>`)).join('');
+fEl.innerHTML=[['all','Toutes']].concat(order.map(k=>[k,D[k].name])).map(([k,n])=>`<button type="button" data-f="${k}" aria-pressed="${flt==k}">${n}</button>`).join('')}
+fEl.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){flt=b.dataset.f;renderRows()}});
+renderRows();
+document.getElementById('dests').innerHTML=order.map(k=>`<a class="dest" href="#${k}"><div class="ph" style="--bc:${COL[k]};background-image:url('${IMG[k].u}')" role="img" aria-label="${IMG[k].c.split(' : ')[0]}"></div><div class="tx"><h3>${D[k].name}</h3><p>${TAG[k]}</p><div class="from">À partir de <b>${eur(Math.min(...D[k].offers.map(o=>o.p)))}</b> pour 4</div></div></a>`).join('');
+document.getElementById('credits').innerHTML='Photos Wikimedia Commons : '+order.map(k=>`<a href="${IMG[k].p}" target="_blank" rel="noopener">${IMG[k].c}</a>`).join(' · ');
+const card=(o,id)=>`<details class="offer" id="${id}"><summary>${o.hot?`<div class="hot">${o.hot}</div>`:''}<div><h3>${o.h}</h3><div class="where">${o.w}</div></div><div class="pr"><span class="num">${eur(o.p)}</span><small>pour 4 personnes</small></div><div class="key">${o.chips.filter(c=>c!=o.hot).map(c=>`<span>${c}</span>`).join('')}</div><div class="tog"><span class="o">Voir le détail</span><span class="c">Masquer le détail</span></div></summary><div class="body"><dl class="facts">${o.f.map(([a,b])=>`<dt>${a}</dt><dd>${fmt(b)}</dd>`).join('')}</dl><div class="cols"><div class="plus"><h4>Pourquoi pour votre famille</h4><ul>${o.plus.map(x=>`<li>${li(x)}</li>`).join('')}</ul></div><div class="attn"><h4>À savoir</h4><ul>${o.attn.map(x=>`<li>${li(x)}</li>`).join('')}</ul></div></div><div class="acts">${LK[o.h]?`<a class="photos" href="${LK[o.h]}" target="_blank" rel="noopener">Voir les photos et la fiche de l'hôtel ↗</a>`:''}<button class="closebtn" type="button">Fermer</button></div>${NB[o.h]?`<p class="nb">${NB[o.h]}</p>`:''}</div></details>`;
+const about=(a,k)=>`<p class="lead">${a.intro}</p><div class="about">${PL[k].map(p=>`<section class="place"><h3>${p.t}</h3><div class="for">Pour : ${p.o}</div><ul>${p.d.map(x=>`<li>${x}</li>`).join('')}</ul></section>`).join('')}<section><h3>Météo fin février</h3><div class="wx">${a.wx.map(([v,l])=>`<div><span class="num">${v}</span><span>${l}</span></div>`).join('')}</div><p>${a.wxt}</p></section><section><h3>À faire sur place</h3><ul>${a.todo.map(x=>`<li>${li(x)}</li>`).join('')}</ul></section><section><h3>Bon à savoir</h3><ul>${a.know.map(x=>`<li>${li(x)}</li>`).join('')}</ul></section></div>`;
+const vr=document.getElementById('v-recap'),vd=document.getElementById('v-dest'),po=document.getElementById('p-offres'),pi=document.getElementById('p-infos'),to=document.getElementById('t-offres'),ti=document.getElementById('t-infos');
+const openState={};let cur=null;
+function sub(w){const inf=w=='infos';to.setAttribute('aria-selected',!inf);ti.setAttribute('aria-selected',inf);po.hidden=inf;pi.hidden=!inf}
+function route(){
+  let h=location.hash.slice(1),tab='offres';
+  if(h.endsWith('-infos')){tab='infos';h=h.slice(0,-6)}
+  if(!D[h])h='recap';
+  document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')=='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(h=='recap'){vr.hidden=false;vd.hidden=true;cur=null;return}
+  vr.hidden=true;vd.hidden=false;
+  if(cur!==h){cur=h;const d=D[h];document.getElementById('d-title').textContent=d.name;document.getElementById('d-lead').textContent=d.lead;const bd=document.getElementById('band');bd.style.setProperty('--bc',COL[h]);bd.style.background=`linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('${IMG[h].u}'),${COL[h]}`;document.getElementById('bfacts').innerHTML=BF[h].map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join('');
+    po.innerHTML=`<div class="bar"><span>${d.offers.length} offres</span><span><button type="button" data-all="1">Tout ouvrir</button><button type="button" data-all="0">Tout fermer</button></span></div>`+d.offers.map((o,i)=>card(o,h+i)).join('');
+    pi.innerHTML=about(d.about,h);
+    (openState[h]||[]).forEach(id=>{const e=document.getElementById(id);if(e)e.open=true});
+    scrollTo(0,0)}
+  sub(tab);
+}
+po.addEventListener('click',e=>{
+  const a=e.target.closest('[data-all]');if(a)po.querySelectorAll('details').forEach(d=>d.open=a.dataset.all=='1');
+  const c=e.target.closest('.closebtn');if(c){const d=c.closest('details');d.open=false;d.scrollIntoView({block:'nearest'})}
+});
+po.addEventListener('toggle',()=>{if(cur)openState[cur]=[...po.querySelectorAll('details[open]')].map(d=>d.id)},true);
+to.addEventListener('click',()=>{history.replaceState(null,'','#'+cur);sub('offres')});
+ti.addEventListener('click',()=>{history.replaceState(null,'','#'+cur+'-infos');sub('infos')});
+addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
