@@ -19,6 +19,25 @@ button{font:inherit;cursor:pointer;color:inherit}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>
+@media(max-width:600px){
+html body nav.tabs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:0 6px}
+html body nav.tabs a{padding:15px 2px 13px;font-size:13.5px;text-align:center;white-space:nowrap}
+body:has(#v-recap:not([hidden])) .trip{display:none}
+html body .trip{font-size:13px}
+html body .filters{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding-inline:18px;scrollbar-width:none}
+html body .filters button{flex:none}
+html body details.offer{padding:0 16px}
+html body summary .tog{display:flex;justify-content:center;align-items:center;min-height:44px;margin-top:10px;border:1px solid var(--line);border-radius:8px;font-size:14px}
+html body .acts{flex-direction:column;align-items:stretch}
+html body .photos,.closebtn{justify-content:center;width:100%;text-align:center;min-height:48px}
+html body .row{padding:14px 14px}
+html body .band{padding:22px 18px 18px}
+html body .bfacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+html body .bfacts b{font-size:17px}
+html body .sub{position:sticky;top:48px;z-index:4;background:var(--bg);margin-inline:-18px;padding-inline:18px}
+}
+</style>
 </head>
 <body>
 
